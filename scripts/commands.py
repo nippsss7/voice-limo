@@ -1,0 +1,7 @@
+FORWARD = "forward"
+BACKWARD = "backward"
+LEFT = "left"
+RIGHT = "right"
+STOP = "stop"
+EXPLAIN = "explain"
+UNKNOWN = "unknown"
